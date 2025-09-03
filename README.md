@@ -1,3 +1,3 @@
-# Emeri Erőforrás Menedszment
+# Emeri Erőforrás Menedzsment
 
 Backend és Web.
